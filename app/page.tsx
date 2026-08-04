@@ -2,64 +2,162 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <div className="bg-gray-100 min-h-screen">
+
+      {/* Navbar */}
+      <div className="flex justify-between items-center px-20 py-5 bg-white sticky top-0 shadow-md">
+
+        <div className="text-3xl font-bold text-blue-500">
+          Mini Course
+        </div>
+
+        <div className="flex gap-10 text-lg">
+
+          <div className="text-black hover:text-blue-500 transition cursor-pointer">
+            Home
+          </div>
+
+          <div className="text-black hover:text-blue-500 transition cursor-pointer">
+            Courses
+          </div>
+
+        </div>
+
+        <button className="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition">
+          Login
+        </button>
+
+      </div>
+
+      {/* Hero */}
+      <div className="flex justify-between items-center px-20 py-16 bg-blue-500">
+
+        <div className="flex flex-col gap-6">
+
+          <div className="text-5xl font-bold text-white">
+            Belajar Skill Baru
+          </div>
+
+          <div className="text-xl text-white w-[450px]">
+            Temukan berbagai kursus menarik untuk meningkatkan kemampuanmu
+            dalam dunia teknologi.
+          </div>
+
+          <button className="bg-blue-800 text-white px-5 py-3 rounded hover:bg-blue-700 transition w-44">
+            Jelajahi
+          </button>
+
+        </div>
+
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+          src="/gambar/karakter.svg"
+          alt="hero"
+          width={420}
+          height={420}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+
+      </div>
+
+      {/* Catalog */}
+      <div className="px-20 py-16">
+
+        <div className="text-3xl font-bold text-center text-black mb-10">
+          Course Catalog
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+
+        <div className="grid grid-cols-3 gap-8">
+
+          {/* Card 1 */}
+          <div className="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+
+            <div className="bg-green-500 text-white rounded w-24 text-center py-1">
+              Beginner
+            </div>
+
             <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+              src="/gambar/HTML.svg"
+              alt="html"
+              width={180}
+              height={180}
+              className="mx-auto"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+            <div className="text-2xl font-bold text-black">
+              HTML Dasar
+            </div>
+
+            <div className="py-3 text-gray-700">
+              Belajar membuat website sederhana menggunakan HTML.
+            </div>
+
+            <button className="bg-blue-500 text-white py-2 rounded w-full hover:bg-blue-600 transition">
+              Ikuti
+            </button>
+
+          </div>
+
+          {/* Card 2 */}
+          <div className="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+
+            <div className="bg-purple-500 text-white rounded w-24 text-center py-1">
+              Popular
+            </div>
+
+            <Image
+              src="/gambar/React.svg"
+              alt="react"
+              width={180}
+              height={180}
+              className="mx-auto py-6"
+            />
+
+            <div className="text-2xl font-bold text-black">
+              React
+            </div>
+
+            <div className="py-3 text-gray-700">
+              Belajar React dari dasar hingga mampu membuat website modern.
+            </div>
+
+            <button className="bg-blue-500 text-white py-2 rounded w-full hover:bg-blue-600 transition">
+              Ikuti
+            </button>
+
+          </div>
+
+          {/* Card 3 */}
+          <div className="bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition">
+
+            <div className="bg-orange-500 text-white rounded w-32 text-center py-1">
+              Intermediate
+            </div>
+
+            <Image
+              src="/gambar/ui.svg"
+              alt="uiux"
+              width={180}
+              height={180}
+              className="mx-auto py-6"
+            />
+
+            <div className="text-2xl font-bold text-black">
+              UI / UX
+            </div>
+
+            <div className="py-3 text-gray-700">
+              Belajar mendesain tampilan aplikasi yang menarik dan nyaman.
+            </div>
+
+            <button className="bg-blue-500 text-white py-2 rounded w-full hover:bg-blue-600 transition">
+              Ikuti
+            </button>
+
+          </div>
+
         </div>
-      </main>
+
+      </div>
+
     </div>
   );
 }
